@@ -1,1 +1,3 @@
-Welcome to the RS011-simple-paint wiki!
+Dobrodosli u simple-paint wiki strane!
+
+Simple Paint program predstavlja softver koji omogućava korisniku crtanje i slikanje na računaru. Ovo je implementacija postojećeg programa 'Paint'.
