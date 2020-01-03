@@ -1,3 +1,3 @@
-Dobrodosli u Simple Paint wiki strane!
+Dobrodosli u _Simple Paint_ wiki strane!
 
-Simple Paint program predstavlja softver koji omogućava korisniku crtanje i slikanje na računaru, kao i jednostavnu manipulaciju slikama. Ovo je implementacija već postojećeg programa 'Paint'.
+**_Simple Paint_** program predstavlja softver koji omogućava korisniku crtanje i slikanje na računaru, kao i jednostavnu manipulaciju slikama. Ovo je implementacija već postojećeg programa _"Paint"_.
